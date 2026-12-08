@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sairajanaveen/panchangsaathi",
+  "title": "PanchangSaathi",
+  "description": "City Panchang, Rahu Kaal, sunrise, vrat context and source-linked temple timings for India.",
+  "version": "1.4.1",
+  "websiteUrl": "https://panchangsaathi.com/",
+  "repository": {
+    "url": "https://github.com/sairajanaveen/panchangsaathi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://panchangsaathi.com/mcp/",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your PanchangSaathi trial key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
