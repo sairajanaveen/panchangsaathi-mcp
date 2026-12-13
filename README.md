@@ -46,3 +46,7 @@ Check a temple’s current announcements before travelling. Fasting and ritual r
 - [City-wise Panchang dataset and API reference](https://panchangsaathi.com/panchang-data/)
 - [Privacy policy](https://panchangsaathi.com/privacy/)
 - [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sairajanaveen%2Fpanchangsaathi/versions/latest)
+
+### Verify a lunar timing
+
+Request Chennai on `2026-12-13` and convert the UTC lunar instants to `Asia/Kolkata`. The public clock rounds to 9:40 AM moonrise and 9:16 PM moonset. Fasting responses can carry a separate horizon convention for observances. Compare the public values in the [Tamil and Roman Tamil WhatsApp example](https://panchangsaathi.com/share-panchang/?place=1264527&state=25&date=2026-12-13&calendar=tamil&lang=ta&second=ta-Latn).
