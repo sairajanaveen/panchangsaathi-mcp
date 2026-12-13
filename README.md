@@ -43,5 +43,6 @@ Check a temple’s current announcements before travelling. Fasting and ritual r
 
 - [PanchangSaathi](https://panchangsaathi.com/)
 - [Calculation method](https://panchangsaathi.com/calculation-method/)
+- [City-wise Panchang dataset and API reference](https://panchangsaathi.com/panchang-data/)
 - [Privacy policy](https://panchangsaathi.com/privacy/)
 - [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.sairajanaveen%2Fpanchangsaathi/versions/latest)
